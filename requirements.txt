@@ -1,0 +1,11 @@
+
+openai
+langchain
+langchain-openai
+langgraph
+ddgs
+fastapi
+uvicorn
+pydantic
+chromadb
+python-dotenv
